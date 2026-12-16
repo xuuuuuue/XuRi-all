@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / 前端
+node_modules/
+dist/
+build/
+
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+
+# 环境变量
+.env
+.env.*
+!.env.example
+
+# 系统
+.DS_Store
